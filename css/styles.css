@@ -1,0 +1,109 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Roboto', sans-serif;
+  line-height: 1.6;
+  background: #edf6f9;
+}
+
+img {
+  width: 80px;
+  border-radius: 50%;
+}
+
+.container {
+  max-width: 700px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  margin: 150px auto;
+  border: 15px solid #cbedf4;
+  background: #cbedf4;
+  border-radius: 15px;
+  box-shadow: 0px 2px 20px 2px rgba(42, 120, 157, 0.41);
+}
+
+/* card */
+.card {
+  width: 100%;
+  color: #fff;
+  background: linear-gradient(90deg, rgb(34, 118, 215), rgb(1, 81, 178));
+  border-radius: 10px;
+  padding: 50px 20px;
+}
+
+.card h2 {
+  font-weight: 400;
+  font-size: 35px;
+}
+
+.card p {
+  font-size: 14px;
+  padding-bottom: 20px;
+}
+.card .email-submit {
+  display: inline-block;
+  width: 65%;
+  border: 1px solid #cbedf4;
+  border-radius: 30px;
+  padding: 5px 20px;
+}
+.card .email-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card .email-card input {
+  outline: none;
+  width: 100%;
+  background: none;
+  color: #edf6f9;
+  border: none;
+}
+
+.card .email-card input::placeholder {
+  color: #edf6f9;
+}
+
+.card .email-card input::-webkit-input-placeholder:focus {
+  border: none;
+}
+
+.card .email-card button {
+  cursor: pointer;
+  background: #edf6f9;
+  border-radius: 50%;
+  border: none;
+  padding: 5px;
+  transition: all 0.5s ease;
+}
+
+.card .email-card button:hover {
+  opacity: 0.5;
+}
+
+.card .email-card button i {
+  padding-top: 2px;
+}
+
+.card .users {
+  padding-top: 25px;
+}
+
+.card .users {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+}
+
+.card .users img {
+  border: 5px solid #cbedf4;
+}
